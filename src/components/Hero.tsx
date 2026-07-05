@@ -68,7 +68,9 @@ export default function Hero() {
               <Image
                 src="/images/hero.png"
                 alt={profile.name}
-                fill
+                width={340}
+                height={480}
+                unoptimized
                 priority
                 className="object-contain object-bottom"
               />
