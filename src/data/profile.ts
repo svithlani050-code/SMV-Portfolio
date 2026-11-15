@@ -10,7 +10,7 @@ export const profile = {
   email: "shyamvithlani16@gmail.com",
   phone: "+91 77384 10414",
   linkedin: null as string | null, // Not provided in CV
-  resumeFile: "/Shyam_Vithlani_Resume.pdf",
+  resumeFile: "/Shyam GenAI Resume.pdf",
 };
 
 export const about = {
@@ -24,8 +24,18 @@ export type ExperienceItem = {
   period: string;
   points: string[];
 };
-
 export const experience: ExperienceItem[] = [
+  {
+    company: "Ecliptica Films",
+    role: "AI Creator",
+    period: "Jun 2026 — Present",
+    points: [
+      "Created cinematic visual concepts that highlighted key emotional and narrative hooks within stories.",
+      "Collaborated with creative teams to align promotional assets with story objectives and brand guidelines.",
+      "Leveraged generative AI tools to streamline creative production while maintaining storytelling quality.",
+      "Participated in iterative creative processes to refine concepts based on stakeholder feedback.",
+    ],
+  },
   {
     company: "PocketFM Entertainment",
     role: "Assistant Creative Director",
@@ -33,8 +43,10 @@ export const experience: ExperienceItem[] = [
     points: [
       "Conceptualized and developed AI-generated promotional creatives for fiction-based stories across multiple genres.",
       "Translated story narratives into visually engaging campaigns designed to capture audience attention and drive engagement.",
-      "Created cinematic visual concepts highlighting key emotional and narrative hooks within stories.",
+      "Created cinematic visual concepts that highlighted key emotional and narrative hooks within stories.",
+      "Collaborated with creative teams to align promotional assets with story objectives and brand guidelines.",
       "Leveraged generative AI tools to streamline creative production while maintaining storytelling quality.",
+      "Developed multiple creative directions and visual approaches for story promotion initiatives.",
     ],
   },
   {
@@ -42,10 +54,11 @@ export const experience: ExperienceItem[] = [
     role: "GenAI Creator",
     period: "Oct 2023 — Mar 2026",
     points: [
-      "Managed end-to-end photography projects — concept development, client communication, shooting, and post-production.",
-      "Tested and adopted new AI tools for detailed, high-fidelity looks.",
+      "Managed end-to-end photography projects, including concept development, client communication, shooting, and post-production.",
+      "Explored new AI tools to achieve detailed visual results.",
       "Produced visual content for weddings, events, and portrait sessions.",
       "Enhanced image quality through professional editing and retouching workflows.",
+      "Guided clients on creative direction, styling, and visual presentation.",
     ],
   },
   {
@@ -53,14 +66,16 @@ export const experience: ExperienceItem[] = [
     role: "Photographer / Cinematographer",
     period: "Mar 2020 — Oct 2023",
     points: [
-      "Undertook cinematic shoots with disciplined timing and planning.",
-      "Managed end-to-end photography projects from concept to post-production.",
+      "Undertook cinematic shoots with careful timing and planning.",
+      "Coordinated with wedding couples and their relatives during photography sessions.",
+      "Managed end-to-end photography projects, including concept development, client communication, shooting, and post-production.",
       "Produced visual content for weddings, events, and portrait sessions.",
-      "Handled post-production entirely in Adobe software (Premiere, Lightroom, After Effects).",
+      "Enhanced image quality through professional editing and retouching workflows.",
+      "Guided clients on creative direction, styling, and visual presentation.",
+      "Handled post-production using Adobe software.",
     ],
   },
 ];
-
 export type Project = {
   title: string;
   description: string;
